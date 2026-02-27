@@ -1,0 +1,4 @@
+[console_scripts]
+ros2-console-tui = ros2_console_tui.cli:main
+ros2_console_tui = ros2_console_tui.cli:main
+rosout-sanity-subscriber = ros2_console_tui.rosout_sanity_subscriber:main
