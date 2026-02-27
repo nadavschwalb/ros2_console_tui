@@ -1,5 +1,0 @@
-setuptools
-click
-
-[test]
-pytest
